@@ -68,6 +68,13 @@ body .capabilities{grid-template-columns:repeat(3,minmax(0,1fr))}
 .tradeshow-gallery figcaption{padding:10px 6px;font-size:14px}
 @media(max-width:760px){.tradeshow-gallery{width:100%}}
 </style>
+<style>
+.outdoor-campaign{margin:1.5rem 0}
+.outdoor-campaign h3{margin:0 0 .8rem}
+.outdoor-banner-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(.5rem,1.5vw,1rem)}
+.outdoor-banner-grid img{display:block;width:100%;height:auto;border-radius:.25rem}
+@media(max-width:700px){.outdoor-banner-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
 </head>
 <body>
 <header class="site-header">
@@ -140,6 +147,15 @@ const io=new IntersectionObserver(entries=>{if(entries.some(e=>e.isIntersecting 
 <figure class="tile reveal" style="margin:0"><img src="Tractor_mower_Banner.png" alt="More Ground. Less Time. A zero-turn mower on rural acreage." loading="lazy" decoding="async" style="display:block;width:100%;height:auto"><figcaption>More Ground. Less Time. · Tractor Supply portfolio concept</figcaption></figure>
 <figure class="tile reveal" style="margin:0"><img src="Pet_Banner.png" alt="Good Food. Great Company. A golden retriever and tabby on a farmhouse porch." loading="lazy" decoding="async" style="display:block;width:100%;height:auto"><figcaption>Good Food. Great Company. · Tractor Supply portfolio concept</figcaption></figure>
 </div>
+<div class="outdoor-campaign">
+<h3>Self-Directed Retail Campaigns</h3>
+<div class="outdoor-banner-grid">
+<img src="assets/images/outdoor-camping-banner.webp" alt="Camping gear. Get out there. Shop camping." width="900" height="1600" loading="lazy" decoding="async">
+<img src="assets/images/outdoor-fishing-banner.webp" alt="Fishing gear. Early start. The lake is yours. Shop fishing." width="900" height="1600" loading="lazy" decoding="async">
+<img src="assets/images/outdoor-cookout-banner.webp" alt="Outdoor cooking. Good food is better with the ones you love. Shop grills." width="900" height="1600" loading="lazy" decoding="async">
+<img src="assets/images/outdoor-rides-banner.webp" alt="Outdoor rides. More wheels. More fun. Shop rides." width="900" height="1600" loading="lazy" decoding="async">
+</div>
+</div>
 <div class="mosaic product-mosaic"><figure class="tile reveal"><img alt="NVMe enclosure on reflective surface" loading="lazy" src="assets/images/nvme-enclosure.webp"><figcaption>Tabletop / Technology</figcaption></figure><figure class="tile reveal product-holster"><img alt="Holster product photograph on industrial bench" loading="lazy" src="hero-product.JPG" onerror="this.onerror=null;this.src='assets/images/hero-product.webp'"><figcaption>Product / Lifestyle Studio</figcaption></figure></div></section>
 <section class="portfolio-block tradeshow-block" aria-labelledby="tradeshow-heading">
 <div class="section-heading reveal"><div><div class="eyebrow">EXPERIENTIAL DESIGN</div><h2 id="tradeshow-heading">Tradeshow Booth Concepts</h2></div><p>Independent concept designs for branded exhibition environments.</p></div>
@@ -158,4 +174,5 @@ const io=new IntersectionObserver(entries=>{if(entries.some(e=>e.isIntersecting 
 <section class="resume" id="resume"><div class="resume-copy reveal"><div class="eyebrow">RESUME</div><h2>Experience meets creativity.</h2><p>Decades of professional photography, creative production, and visual problem-solving.</p><a class="button gold" href="Ken_Resume.pdf" target="_blank" rel="noopener">VIEW RESUME PDF <span>↗</span></a></div><div class="resume-points reveal"><div><strong>We The People Holsters</strong><span>Commercial advertising, product photography, graphic design, and digital imaging.</span></div><div><strong>Cashman Professional</strong><span>Weddings, conferences, entertainment, events, client collaboration, and photographer training.</span></div><div><strong>Canon</strong><span>EOS technical support, photographic education, and creative problem-solving.</span></div><div><strong>Sitel</strong><span>Team leadership, coaching, and production-minded workflows.</span></div></div></section>
 <section class="contact" id="contact"><div aria-hidden="true" class="sunset"><div class="mountain one"></div><div class="mountain two"></div></div><div class="contact-inner reveal"><div class="eyebrow">READY TO CREATE SOMETHING MEMORABLE?</div><h2>Let's make something worth looking at.</h2><p>Available for visual-content, product-imaging, graphics, and creative-production opportunities.</p><div class="contact-actions"><a class="button gold" href="mailto:kenimail@yahoo.com">GET IN TOUCH <span>→</span></a><a class="button" href="tel:+17578165955">757.816.5955</a></div></div></section>
 </main><footer><span>© 2026 Ken Israelson</span><span>Murfreesboro, Tennessee</span></footer><script src="script.js"></script></body></html>
+
 
