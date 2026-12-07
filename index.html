@@ -61,7 +61,6 @@ body .capabilities{grid-template-columns:repeat(3,minmax(0,1fr))}
 .landscape-gallery img{display:block;width:100%;height:auto;object-fit:contain;border-radius:10px}
 .landscape-gallery figcaption{padding:10px 6px;font-size:14px}
 @media(max-width:760px){body .capabilities{grid-template-columns:1fr}.landscape-gallery{width:100%;grid-template-columns:1fr}}
-
 .tradeshow-gallery{width:90%;max-width:1120px;margin-inline:auto;display:grid;grid-template-columns:minmax(0,1fr);gap:clamp(24px,4vw,48px)}
 .tradeshow-gallery figure{margin:0;min-width:0}
 .tradeshow-gallery img{display:block;width:100%;height:auto;object-fit:contain;border-radius:10px}
@@ -134,6 +133,25 @@ const io=new IntersectionObserver(entries=>{if(entries.some(e=>e.isIntersecting 
 }else{compare(true);}
 })();
 </script></section>
+<!-- Kitchen and home remodel: uses existing approved images without alteration. -->
+<section class="kitchen-remodel-gallery" aria-labelledby="kitchen-remodel-title">
+<style>
+.kitchen-remodel-gallery{max-width:1200px;margin:3rem auto 1.5rem}
+.kitchen-remodel-gallery h3{font-size:clamp(1.35rem,3vw,2rem);margin:0 0 .4rem;letter-spacing:.035em}
+.kitchen-remodel-gallery p{margin:0 0 1.3rem;line-height:1.6;opacity:.8}
+.kitchen-remodel-gallery .kitchen-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(14px,2vw,26px);align-items:start}
+.kitchen-remodel-gallery figure{min-width:0;margin:0}
+.kitchen-remodel-gallery img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;border-radius:10px}
+.kitchen-remodel-gallery figcaption{padding:12px 4px 0;font-size:clamp(13px,1.04vw,15px);line-height:1.5}
+@media(max-width:760px){.kitchen-remodel-gallery .kitchen-pair{grid-template-columns:1fr}}
+</style>
+<h3 id="kitchen-remodel-title">KITCHEN &amp; HOME REMODEL</h3>
+<p>An imagined renovation from a traditional enclosed kitchen to a bright, connected living space.</p>
+<div class="kitchen-pair">
+<figure class="reveal"><img src="Kitchen%20and%20home%20remodel%2001.png" alt="Before: traditional oak kitchen with adjoining family room" loading="lazy" decoding="async"><figcaption>BEFORE · Traditional kitchen concept</figcaption></figure>
+<figure class="reveal"><img src="Kitchen%20and%20home%20remodel%2002.png" alt="After: modern open-plan kitchen, dining and family room" loading="lazy" decoding="async"><figcaption>AFTER · Open-concept renovation visualization</figcaption></figure>
+</div>
+</section>
 <div class="showcase-grid concept-outpost-grid backyard-projects"><figure class="showcase-item reveal"><img alt="Backyard project concept 01" loading="lazy" decoding="async" src="Backyard_Project_01.png"></figure><figure class="showcase-item reveal"><img alt="Backyard project concept 02" loading="lazy" decoding="async" src="Backyard_Project_02.png"></figure></div>
 </section>
 <section class="portfolio-block product-block"><div class="section-heading reveal"><div><div class="eyebrow">PRODUCT &amp; E-COMMERCE</div><h2>Built to make the subject matter.</h2></div><p>Controlled light, clean surfaces, believable texture, and production-minded consistency.</p></div>
@@ -151,7 +169,6 @@ const io=new IntersectionObserver(entries=>{if(entries.some(e=>e.isIntersecting 
 <figure class="reveal"><img alt="Azurea Cay tradeshow booth specification sheet" loading="lazy" decoding="async" src="Azurea_Cay_Tradeshow_Booth_Spec_Sheet.png"><figcaption>Azurea Cay / Concept Specification Sheet</figcaption></figure>
 <figure class="reveal"><img alt="Valohstra automotive tradeshow booth concept" loading="lazy" decoding="async" src="Valohstra%20Tradeshow%20Booth.png"><figcaption>VALOHSTRA / Automotive Exhibition Concept</figcaption></figure>
 </div></section>
-
 <section class="portfolio-block creative-block"><div class="section-heading reveal"><div><div class="eyebrow">GRAPHICS AND CREATIVE COMPOSITING</div><h2>Photography pushed further.</h2></div><p>Campaign concepts, visual treatments, compositing, graphic transformation, and AI-assisted creative production.</p></div><div class="mosaic creative-mosaic"><figure class="tile tall reveal"><img alt="Oakley Rafter volcanic advertising concept" loading="lazy" src="assets/images/oakley-rafter-lava.webp"><figcaption>Advertising Concept / Oakley Rafter</figcaption></figure><figure class="tile wide reveal"><img alt="ESP LTD MH-350FM advertising composition" loading="lazy" src="assets/images/esp-ltd-mh350fm.webp"><figcaption>Music Product Advertising</figcaption></figure><figure class="tile wide reveal"><img alt="Corvette burnout pop-out compositing treatment" loading="lazy" src="assets/images/corvette-popout.webp"><figcaption>Automotive Composite / Dimensional Frame</figcaption></figure></div></section>
 <section class="portfolio-block event-block"><div class="section-heading reveal"><div><div class="eyebrow">PEOPLE &amp; EVENTS</div><h2>Moments with energy.</h2></div><p>Live performance, corporate events, audiences, and candid human interaction.</p></div><div class="mosaic events-mosaic"><figure class="tile tall reveal"><img alt="Aerial performance over a water stage" loading="lazy" src="assets/images/le-reve-enhanced.webp"><figcaption>Live Performance</figcaption></figure><figure class="tile reveal"><img alt="Outdoor corporate team event" loading="lazy" src="assets/images/event-outdoor.webp"><figcaption>Team / Outdoor Event</figcaption></figure><figure class="tile reveal omnia-event"><img alt="OMNIA nightclub kinetic chandelier and theatrical lighting" loading="lazy" src="Omnia.jpg"><figcaption>OMNIA / Live Entertainment</figcaption></figure></div></section>
 <section class="portfolio-block wedding-block"><div aria-hidden="true" class="wedding-bg"></div><div class="section-heading reveal"><div><div class="eyebrow">WEDDINGS &amp; PORTRAITURE</div><h2>Quiet details. Real connection.</h2></div><p>Romantic portraiture, storytelling details, and intimate moments without overworking the scene.</p></div><div class="mosaic wedding-mosaic"><figure class="tile wide reveal"><img alt="Bride reflected in a mirror" loading="lazy" src="assets/images/bride-mirror.webp"><figcaption>Wedding Portrait</figcaption></figure><figure class="tile tall reveal"><img alt="Wedding rings in front of deep red roses" loading="lazy" src="assets/images/wedding-rings.webp"><figcaption>Wedding Detail</figcaption></figure><figure class="tile tall reveal"><img alt="Wedding couple portrait against stained glass" loading="lazy" src="assets/images/wedding-couple.webp"><figcaption>Bridal Portrait</figcaption></figure></div></section>
@@ -161,5 +178,3 @@ const io=new IntersectionObserver(entries=>{if(entries.some(e=>e.isIntersecting 
 <section class="resume" id="resume"><div class="resume-copy reveal"><div class="eyebrow">RESUME</div><h2>Experience meets creativity.</h2><p>Decades of professional photography, creative production, and visual problem-solving.</p><a class="button gold" href="Ken_Resume.pdf" target="_blank" rel="noopener">VIEW RESUME PDF <span>↗</span></a></div><div class="resume-points reveal"><div><strong>We The People Holsters</strong><span>Commercial advertising, product photography, graphic design, and digital imaging.</span></div><div><strong>Cashman Professional</strong><span>Weddings, conferences, entertainment, events, client collaboration, and photographer training.</span></div><div><strong>Canon</strong><span>EOS technical support, photographic education, and creative problem-solving.</span></div><div><strong>Sitel</strong><span>Team leadership, coaching, and production-minded workflows.</span></div></div></section>
 <section class="contact" id="contact"><div aria-hidden="true" class="sunset"><div class="mountain one"></div><div class="mountain two"></div></div><div class="contact-inner reveal"><div class="eyebrow">READY TO CREATE SOMETHING MEMORABLE?</div><h2>Let's make something worth looking at.</h2><p>Available for visual-content, product-imaging, graphics, and creative-production opportunities.</p><div class="contact-actions"><a class="button gold" href="mailto:kenimail@yahoo.com">GET IN TOUCH <span>→</span></a><a class="button" href="tel:+17578165955">757.816.5955</a></div></div></section>
 </main><footer><span>© 2026 Ken Israelson</span><span>Murfreesboro, Tennessee</span></footer><script src="script.js"></script></body></html>
-
-
