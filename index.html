@@ -191,7 +191,10 @@ const io=new IntersectionObserver(entries=>{if(entries.some(e=>e.isIntersecting 
 </div>
 <div class="mosaic product-mosaic"><figure class="tile reveal"><img alt="NVMe enclosure on reflective surface" loading="lazy" src="assets/images/nvme-enclosure.webp"><figcaption>Tabletop / Technology</figcaption></figure><figure class="tile reveal product-holster"><img alt="Carbon-fiber-patterned holster on a workshop bench with sparks in the background" loading="lazy" decoding="async" width="941" height="1672" src="Daily%20Grind%209x16.png"><figcaption>Daily Grind / Product &amp; Lifestyle</figcaption></figure></div>
 <figure class="showcase-item" style="width:min(100%,360px);margin:2rem auto 0">
-<video controls playsinline preload="metadata" width="1080" height="1920" style="display:block;width:100%;height:auto;aspect-ratio:9/16;border-radius:10px" aria-label="Snap-Fit Technology product animation"><source src="WTPH_Product_Animation.mp4" type="video/mp4">Your browser does not support embedded video.</video>
+<video id="snap-fit-video" controls muted loop playsinline preload="auto" width="1080" height="1920" style="display:block;width:100%;height:auto;aspect-ratio:9/16;border-radius:10px" aria-label="Snap-Fit Technology product animation"><source src="WTPH_Product_Animation.mp4" type="video/mp4">Your browser does not support embedded video.</video>
+<script>
+(()=>{const v=document.getElementById('snap-fit-video');if(!v)return;const play=()=>{if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches)v.play().catch(()=>{});};if('IntersectionObserver' in window){const io=new IntersectionObserver(entries=>{if(entries.some(e=>e.isIntersecting)){io.disconnect();play();}},{threshold:0.5});io.observe(v);}else{play();}})();
+</script>
 <figcaption><strong>Snap-Fit Technology</strong><br>Product Animation · Adobe Photoshop · Keyframe animation</figcaption>
 </figure>
 </section>
